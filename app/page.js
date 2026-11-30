@@ -8,7 +8,7 @@ import AddTitleModal from "./components/AddTitleModal";
 import EditEpisodeModal from "./components/EditEpisodeModal";
 import Footer from "./components/Footer";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://tv-backend-pi.vercel.app";
 const JSON_HEADERS = { "Content-Type": "application/json" };
 const THEME_KEY = "marshall_theme_pref";
 

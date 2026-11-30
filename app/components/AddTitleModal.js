@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://tv-backend-pi.vercel.app";
 
 export default function AddTitleModal({ isDark, onClose, onAdd }) {
   const [title, setTitle] = useState("");
